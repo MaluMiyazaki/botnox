@@ -1,0 +1,8 @@
+{
+  "name": "botnox",
+  "version": "1.0.0",
+  "main": "botnox.js",
+  "dependencies": {
+    "discord.js": "^14.0.0"
+  }
+}
